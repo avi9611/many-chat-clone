@@ -15,7 +15,10 @@ const CTASection = () => {
             </p>
           </div>
           <div className="self-center flex gap-4 text-base font-normal mt-8">
-            <button className="justify-center items-center border flex gap-2 text-white bg-blue-600 px-6 py-3 border-solid border-blue-600 rounded-lg shadow-md max-md:px-5 hover:bg-blue-700 transition-all font-semibold">
+            <button
+              className="justify-center items-center border flex gap-2 text-white bg-blue-600 px-6 py-3 border-solid border-blue-600 rounded-lg shadow-md max-md:px-5 hover:bg-blue-700 transition-all font-semibold"
+              onClick={() => window.location.href = "/dashboard"}
+            >
               <div className="text-base self-stretch my-auto">Sign Up</div>
             </button>
             <button className="justify-center items-center border flex gap-2 text-blue-700 px-6 py-3 border-solid border-blue-200 bg-white rounded-lg shadow-md max-md:px-5 hover:bg-blue-50 transition-all font-semibold">

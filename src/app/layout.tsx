@@ -4,6 +4,8 @@ import "./globals.css";
 import {
   ClerkProvider
 } from '@clerk/nextjs'
+import { ThemeProvider } from "@/providers/theme-provider";
+import { Toaster } from "sonner";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -20,10 +22,19 @@ export default function RootLayout({
   return (
     <ClerkProvider>
     <html lang="en">
-      <body className={inter.className + " transition-all duration-700 bg-gradient-to-br from-pink-50 via-yellow-50 to-cyan-50 min-h-screen"}>
-        <div id="page-transition-wrapper" className="transition-opacity duration-700 ease-in-out">
-          {children}
-        </div>
+
+      <body
+        suppressHydrationWarning 
+        className={inter.className}>
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="dark"
+            enableSystem
+            disableTransitionOnChange
+          >
+        {children}
+        <Toaster />
+        </ThemeProvider>
       </body>
     </html>
     </ClerkProvider>

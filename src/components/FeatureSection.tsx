@@ -73,21 +73,7 @@ const FeatureSection: React.FC<FeatureSectionProps> = ({
                 ))}
               </div>
             </div>
-            {showActions && (
-              <div className="flex items-center gap-6 text-base font-normal mt-20 max-md:mt-10">
-                <button className="justify-center items-center border self-stretch flex gap-2 overflow-hidden my-auto px-6 py-3 border-solid border-blue-600 text-white bg-blue-600 max-md:px-5 hover:bg-blue-700 transition-all rounded-lg">
-                  <div className="text-base self-stretch my-auto font-semibold">Learn More</div>
-                </button>
-                <button className="self-stretch flex items-center gap-2 overflow-hidden justify-center my-auto hover:underline text-blue-700 transition-all">
-                  <div className="text-base self-stretch my-auto font-semibold">Sign Up</div>
-                  <img
-                    src="https://api.builder.io/api/v1/image/assets/TEMP/f5b3b53d63fcbbc177920efdeec658bccec9b68f?placeholderIfAbsent=true"
-                    alt="Arrow"
-                    className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
-                  />
-                </button>
-              </div>
-            )}
+            {/* Actions removed as requested */}
           </div>
         ) : (
           <div className={`flex w-full items-center gap-[40px_80px] flex-wrap max-md:max-w-full ${imagePosition === 'left' ? 'flex-row-reverse' : ''}`}>

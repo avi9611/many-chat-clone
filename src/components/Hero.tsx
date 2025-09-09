@@ -49,7 +49,10 @@ const Hero = () => {
             <button className="justify-center items-center border bg-blue-600 flex gap-2 text-white px-6 py-3 border-solid border-blue-600 rounded-lg shadow-md max-md:px-5 hover:bg-blue-700 transition-all">
               <div className="self-stretch my-auto font-semibold">Learn More</div>
             </button>
-            <button className="justify-center items-center border bg-white/80 flex gap-2 text-blue-700 px-6 py-3 border-solid border-blue-200 rounded-lg shadow-md max-md:px-5 hover:bg-blue-50 transition-all">
+            <button
+              className="justify-center items-center border bg-white/80 flex gap-2 text-blue-700 px-6 py-3 border-solid border-blue-200 rounded-lg shadow-md max-md:px-5 hover:bg-blue-50 transition-all"
+              onClick={() => window.location.href = "/dashboard"}
+            >
               <div className="self-stretch my-auto font-semibold">Sign Up</div>
             </button>
           </div>
