@@ -84,14 +84,14 @@ const Header = () => {
   const quickLinks = ["Link A", "Link B", "Link C", "Link D", "Link E"];
 
   return (
-    <header className="w-full overflow-hidden bg-white">
-      <nav className="justify-between items-center flex min-h-[72px] w-full overflow-hidden text-base font-normal px-16 py-0 max-md:max-w-full max-md:px-5">
+    <header className="w-full overflow-hidden bg-white/80 shadow-md border-b border-gray-200">
+      <nav className="justify-between items-center flex min-h-[72px] w-full overflow-hidden text-base font-normal px-16 py-0 max-md:max-w-full max-md:px-5 transition-all">
         <div className="self-stretch flex min-w-60 w-full items-center gap-[40px_100px] justify-between flex-wrap flex-1 shrink basis-[0%] my-auto max-md:max-w-full">
           <div className="self-stretch flex min-w-60 items-center gap-6 text-black flex-wrap my-auto max-md:max-w-full">
             <img
-              src="https://api.builder.io/api/v1/image/assets/TEMP/96680e37efc9a728cefc7a5807d6cb62e96c6607?placeholderIfAbsent=true"
+              src="/insta.jpg"
               alt="AutoGram Logo"
-              className="aspect-[2.33] object-contain w-[84px] self-stretch shrink-0 my-auto"
+              className="aspect-[2.33] object-contain w-[84px] self-stretch shrink-0 my-auto transition-transform duration-300"
             />
             <div className="self-stretch flex min-w-60 items-center gap-8 overflow-hidden my-auto">
               <div className="self-stretch flex gap-2.5 my-auto">
@@ -120,11 +120,11 @@ const Header = () => {
             </div>
           </div>
           <div className="self-stretch flex items-center gap-4 whitespace-nowrap justify-center my-auto">
-            <button className="justify-center items-center border self-stretch flex gap-2 text-primary my-auto px-5 py-2 border-solid border-primary hover:bg-primary/10 transition-colors">
-              <div className="text-primary text-base self-stretch my-auto">Go</div>
+            <button className="justify-center items-center border self-stretch flex gap-2 text-blue-700 bg-white my-auto px-5 py-2 border-solid border-blue-200 rounded-lg hover:bg-blue-50 transition-all">
+              <div className="text-base self-stretch my-auto font-semibold">Go</div>
             </button>
-            <button className="justify-center items-center border self-stretch flex gap-2 text-primary-foreground bg-gradient-primary my-auto px-5 py-2 border-solid border-primary hover:opacity-90 transition-opacity">
-              <div className="text-primary-foreground text-base self-stretch my-auto">Join</div>
+            <button className="justify-center items-center border self-stretch flex gap-2 text-white bg-blue-600 my-auto px-5 py-2 border-solid border-blue-600 rounded-lg hover:bg-blue-700 transition-all">
+              <div className="text-base self-stretch my-auto font-semibold">Join</div>
             </button>
           </div>
         </div>
@@ -132,7 +132,7 @@ const Header = () => {
       
       {isMegaMenuOpen && (
         <div
-          className="justify-center items-stretch flex w-full overflow-hidden text-black flex-wrap border-b-black border-b border-solid max-md:max-w-full"
+          className="justify-center items-stretch flex w-full overflow-hidden text-gray-800 flex-wrap border-b border-gray-200 max-md:max-w-full bg-white/90 backdrop-blur-lg animate-fade-in transition-all"
           onMouseEnter={() => setIsMegaMenuOpen(true)}
           onMouseLeave={() => setIsMegaMenuOpen(false)}
         >
@@ -142,15 +142,15 @@ const Header = () => {
                 <div className="text-black text-sm font-semibold">{serviceGroup.category}</div>
                 <div className="w-full mt-4">
                   {serviceGroup.items.map((item, itemIndex) => (
-                    <div key={itemIndex} className="flex min-h-[61px] max-w-full w-80 gap-3 py-2 hover:bg-gray-50 transition-colors cursor-pointer">
+                    <div key={itemIndex} className="flex min-h-[61px] max-w-full w-80 gap-3 py-2 hover:bg-gray-100 transition-all cursor-pointer rounded-lg">
                       <img
                         src={item.icon}
                         alt={item.title}
                         className="aspect-[1] object-contain w-6 shrink-0"
                       />
                       <div className="min-w-60 flex-1 shrink basis-[0%]">
-                        <div className="text-black text-base font-semibold">{item.title}</div>
-                        <div className="text-black text-sm font-normal">{item.description}</div>
+                        <div className="text-base font-semibold text-blue-700">{item.title}</div>
+                        <div className="text-sm font-normal text-gray-700">{item.description}</div>
                       </div>
                     </div>
                   ))}

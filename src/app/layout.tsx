@@ -16,7 +16,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className + " transition-all duration-700 bg-gradient-to-br from-pink-50 via-yellow-50 to-cyan-50 min-h-screen"}>
+        <div id="page-transition-wrapper" className="transition-opacity duration-700 ease-in-out">
+          {children}
+        </div>
+      </body>
     </html>
   );
 }

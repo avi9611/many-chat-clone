@@ -7,6 +7,7 @@ import FeatureSection from '@/components/FeatureSection';
 import TestimonialSection from '@/components/TestimonialSection';
 import CTASection from '@/components/CTASection';
 import Footer from '@/components/Footer';
+import PricingSection from '@/components/PricingSection';
 
 export default function Home() {
   const mainFeatures = [
@@ -41,10 +42,10 @@ export default function Home() {
   ];
 
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden animate-fade-in transition-all duration-700">
       <Header />
 
-      <main>
+      <main className="transition-all duration-700 bg-white/70 rounded-3xl shadow-xl mx-auto max-w-7xl mt-6 mb-10 p-2 md:p-8 animate-fade-in">
         <Hero />
 
         <FeatureSection
@@ -72,6 +73,7 @@ export default function Home() {
 
         <TestimonialSection />
 
+        <PricingSection />
         <CTASection />
       </main>
 
