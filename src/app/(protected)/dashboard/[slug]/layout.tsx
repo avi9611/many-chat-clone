@@ -10,7 +10,7 @@ type Props = {
 const Layout = ({ children, params }: Props) => {
   return (
     <div className='flex'>
-      <Sidebar slug={params.slug} />
+      <Sidebar slug={params.slug} page={params.slug} />
       <div className='flex-1'>
         {children}
       </div>
