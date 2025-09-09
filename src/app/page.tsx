@@ -51,7 +51,7 @@ export default function Home() {
         <FeatureSection
           title="Unlock Seamless Engagement with AI-Driven Messaging and Comment Automation"
           description="AutoGram's AI-driven messaging ensures prompt and personalized responses to your audience, enhancing customer satisfaction. Additionally, our comment automation feature allows you to effortlessly engage with users, turning every interaction into a valuable opportunity."
-          image="https://api.builder.io/api/v1/image/assets/TEMP/a0a31c5c07dbabcfc04bfb9db7220475119ecfb3?placeholderIfAbsent=true"
+          image="/instaaii.jpg"
           imagePosition="right"
         />
 
@@ -66,7 +66,7 @@ export default function Home() {
         <FeatureSection
           title="Unlock the Power of Instagram Engagement with AutoGram's Automation Solutions"
           description="With AutoGram, save valuable time by automating your Instagram interactions. Experience a boost in engagement and conversion rates as you connect with your audience effortlessly."
-          image="https://api.builder.io/api/v1/image/assets/TEMP/a0a31c5c07dbabcfc04bfb9db7220475119ecfb3?placeholderIfAbsent=true"
+          image="/feature.webp"
           imagePosition="right"
           benefits={benefits}
         />

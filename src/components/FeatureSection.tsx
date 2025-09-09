@@ -126,7 +126,8 @@ const FeatureSection: React.FC<FeatureSectionProps> = ({
               <img
                 src={image}
                 alt="Feature illustration"
-                className="aspect-[15/16] object-contain w-full self-stretch min-w-60 flex-1 shrink basis-[0%] my-auto max-md:max-w-full rounded-xl border border-gray-100 transition-all duration-300"
+                className="aspect-[15/16] object-contain w-full self-stretch min-w-60 flex-1 shrink basis-[0%] my-auto max-md:max-w-full rounded-2xl border-4 border-blue-200 animate-float shadow-lg transition-transform duration-500 hover:scale-105"
+                style={{ animationDuration: '3s' }}
               />
             )}
           </div>
@@ -137,3 +138,6 @@ const FeatureSection: React.FC<FeatureSectionProps> = ({
 };
 
 export default FeatureSection;
+
+// Add float animation for feature images
+// Tailwind doesn't have animate-float by default, so add keyframes via global CSS if not present

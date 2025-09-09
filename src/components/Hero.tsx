@@ -3,7 +3,7 @@ import React from 'react';
 const Hero = () => {
   return (
     <section
-      className="flex flex-col justify-center items-center overflow-hidden relative min-h-[900px] w-full px-16 py-0 max-md:max-w-full max-md:px-5 transition-all"
+      className="flex flex-col lg:flex-row justify-center items-center overflow-hidden relative min-h-[900px] w-full px-16 py-0 max-md:max-w-full max-md:px-5 transition-all"
       style={{
         backgroundImage: "url('/background.jpg')",
         backgroundSize: "cover",
@@ -12,9 +12,19 @@ const Hero = () => {
       }}
     >
       <div className="absolute inset-0 bg-black/60 pointer-events-none"></div>
-      <div className="relative max-w-screen-xl self-stretch flex min-w-60 w-full flex-col flex-1 shrink basis-[0%] my-auto max-md:max-w-full animate-fade-in">
-        <div className="max-w-[560px] items-stretch flex w-[560px] flex-col max-md:max-w-full">
-          <div className="w-full text-white max-md:max-w-full">
+      <div className="relative max-w-screen-xl self-stretch flex min-w-60 w-full flex-1 shrink basis-[0%] my-auto max-md:max-w-full animate-fade-in flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
+        {/* Image Section */}
+        <div className="flex-shrink-0 flex justify-center items-center lg:items-start w-full lg:w-[420px] mb-10 lg:mb-0">
+          <img
+            src="/insta.jpg"
+            alt="Instagram Automation"
+            className="rounded-2xl border-4 border-white/80 shadow-xl object-cover w-[340px] h-[340px] lg:w-[420px] lg:h-[420px] transition-all"
+            style={{ background: "rgba(255,255,255,0.08)", padding: "12px" }}
+          />
+        </div>
+        {/* Text Section */}
+        <div className="max-w-[560px] flex flex-col justify-center items-start bg-white/10 backdrop-blur-md rounded-2xl border border-white/20 p-10 lg:p-12 shadow-lg transition-all">
+          <div className="w-full text-white">
             <h1
               className="text-[56px] font-extrabold leading-[67px] max-md:max-w-full max-md:text-[40px] max-md:leading-[54px] transition-all"
               style={{
