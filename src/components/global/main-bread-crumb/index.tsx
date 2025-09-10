@@ -6,10 +6,31 @@ type Props = {
   slug?: string;
 };
 
+const normalizePageKey = (page: string) => {
+  switch (page.toLowerCase()) {
+    case "automation":
+    case "automations":
+      return { key: "AUTOMATIONS", label: "Automations" };
+    case "integration":
+    case "integrations":
+      return { key: "INTEGRATIONS", label: "Integrations" };
+    case "settings":
+      return { key: "SETTINGS", label: "Settings" };
+    case "contacts":
+      return { key: "CONTACTS", label: "Contacts" };
+    case "home":
+      return { key: "HOME", label: "Home" };
+    default:
+      return { key: page.toUpperCase(), label: page.charAt(0).toUpperCase() + page.slice(1) };
+  }
+};
+
 const MainBreadCrumb = ({ page, slug }: Props) => {
+  const { key: normalizedKey, label: displayLabel } = normalizePageKey(page);
+
   return (
     <div className="flex items-center justify-center w-full h-[220px]">
-      {page === "Home" && (
+      {normalizedKey === "HOME" && (
         <div className="flex flex-col items-center justify-center">
           <div className="radial--gradient py-5 lg:py-10 flex flex-col items-center">
             <p className="text-text-secondary text-lg">welcome back</p>
@@ -21,10 +42,10 @@ const MainBreadCrumb = ({ page, slug }: Props) => {
           </div>
         </div>
       )}
-      {page !== "Home" && (
+      {normalizedKey !== "HOME" && (
         <span className="flex items-center gap-3 text-2xl font-semibold">
-          <span className="text-4xl">{PAGE_ICON[page.toUpperCase()]}</span>
-          <h2 className="capitalize text-2xl font-semibold">{page}</h2>
+          <span className="text-4xl">{PAGE_ICON[normalizedKey]}</span>
+          <h2 className="capitalize text-2xl font-semibold">{displayLabel}</h2>
         </span>
       )}
     </div>
