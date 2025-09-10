@@ -1,4 +1,5 @@
 
+import Navbar from '@/components/global/navbar'
 import Sidebar from '@/components/global/sidebar'
 import React from 'react'
 
@@ -12,7 +13,7 @@ const Layout = ({ children, params }: Props) => {
     <div className='flex'>
       <Sidebar slug={params.slug} page={params.slug} />
       <div className='flex-1'>
-        {children}
+        <Navbar slug={params.slug} />
       </div>
     </div>
   )
