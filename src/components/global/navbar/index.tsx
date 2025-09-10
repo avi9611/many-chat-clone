@@ -24,6 +24,7 @@ const Navbar = ({slug}: Props) => {
                 className='lg:hidden'
                 title="Sidebar"
                 description="Navigation menu"
+                side="left"
                 >
                   <Sidebar slug={slug} page={page} mobile={true} />
 
