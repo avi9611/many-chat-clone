@@ -7,6 +7,7 @@ import React from 'react'
 import Sheet from '../sheet'
 import Sidebar from '../sidebar'
 import CreateAutomation from '../create-automation'
+import MainBreadCrumb from '../main-bread-crumb'
 
 type Props = {
     slug: string
@@ -17,8 +18,8 @@ const Navbar = ({slug}: Props) => {
     const currentPage = PAGE_BREAD_CRUMBS.includes(page) || page == slug
 
   return currentPage && (
-    <div className="w-full flex justify-end items-start px-6 py-4 relative">
-        <div className="flex items-center w-full">
+    <div className="w-full px-6 py-4">
+        <div className="flex justify-end items-start w-full relative">
             <span className="mr-auto">
                 <Sheet
                 trigger={<Menu />}
@@ -33,6 +34,12 @@ const Navbar = ({slug}: Props) => {
             <div className="absolute right-6 top-4">
                 <CreateAutomation />
             </div>
+        </div>
+        <div className="w-full flex justify-center mt-2">
+            <MainBreadCrumb
+                page={page === slug ? 'Home' : page}
+                slug={slug}
+            />
         </div>
     </div>
   )

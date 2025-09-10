@@ -11,7 +11,7 @@ const Layout = ({ children, params }: Props) => {
   return (
     <div className="flex bg-zinc-500 min-h-screen w-full p-4">
       <Sidebar slug={params.slug} page={params.slug} />
-      <div className="flex-1">
+      <div className="flex-1 flex flex-col items-center">
         <Navbar slug={params.slug} />
       </div>
     </div>
