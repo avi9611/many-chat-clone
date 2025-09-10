@@ -13,6 +13,7 @@ const Layout = ({ children, params }: Props) => {
       <Sidebar slug={params.slug} page={params.slug} />
       <div className="flex-1 flex flex-col items-center">
         <Navbar slug={params.slug} />
+        {children}
       </div>
     </div>
   );

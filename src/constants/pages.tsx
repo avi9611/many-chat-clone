@@ -4,3 +4,15 @@ export const PAGE_BREAD_CRUMBS: string[] = [
     'integrations',
     'settings'
 ]
+
+type Props = {
+    [page in string]: React.ReactNode
+}
+
+export const PAGE_ICON:Props = {
+    AUTOMATIONS: <>🤖</>,
+    CONTACTS: <>👥</>,
+    INTEGRATIONS: <>🔗</>,
+    SETTINGS: <>⚙️</>,
+    HOME: <>🏠</>,
+}
