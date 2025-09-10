@@ -12,7 +12,7 @@ const Items = ({ page, slug }: Props) => {
   return SIDEBAR_MENU.map((item) => (
     <Link
       key={item.id}
-      href={item.label === 'home' ? `/dashboard/${slug}` : `/dashboard/${slug}/${item.label}`}
+      href={item.label === 'home' ? `/dashboard` : `/dashboard/${slug}/${item.label}`}
       className={cn(
         "capitalize flex gap-x-2 rounded-full p-3",
         page === item.label && "bg-[#171717]",
