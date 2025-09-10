@@ -1,7 +1,7 @@
 "use client";
 import { usePaths } from "@/hooks/user-nav";
 import { cn } from "@/lib/utils";
-import { Link } from "lucide-react";
+import Link from "next/link";
 import React from "react";
 
 type Props = {};
