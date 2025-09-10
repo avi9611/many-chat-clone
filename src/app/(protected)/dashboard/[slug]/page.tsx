@@ -2,9 +2,11 @@ import React from 'react'
 
 type Props = {}
 
-const Page = (props: Props) => {
-  // Only render Dashboard for the base slug route, not for subpages like /settings, /automations, etc.
-  // Next.js will only render this file for /dashboard/[slug], not for nested routes.
+import { redirect } from "next/navigation";
+
+const Page = ({ params }: { params: { slug: string } }) => {
+  // Redirect /dashboard/[slug] to /dashboard/[slug]/[slug]
+  redirect(`/dashboard/${params.slug}/${params.slug}`);
   return null;
 }
 
