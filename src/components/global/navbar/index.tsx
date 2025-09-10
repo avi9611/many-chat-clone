@@ -21,9 +21,11 @@ const Navbar = ({slug}: Props) => {
             <span>
                 <Sheet
                 trigger={<Menu />}
-                className = 'lg:hidden'>
-                
-                  <Sidebar slug={slug} page={page} />
+                className='lg:hidden'
+                title="Sidebar"
+                description="Navigation menu"
+                >
+                  <Sidebar slug={slug} page={page} mobile={true} />
 
                 </Sheet>
             </span>

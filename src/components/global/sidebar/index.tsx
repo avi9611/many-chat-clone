@@ -10,12 +10,13 @@ import { SubscriptionPlan } from "../subscription-plan";
 type Props = {
   slug?: string;
   page: string;
+  mobile?: boolean;
 };
 
-const Sidebar = ({ slug, page }: Props) => {
+const Sidebar = ({ slug, page, mobile }: Props) => {
   const {} = usePaths();
   return (
-    <div className="w-[250px] min-w-[250px] max-w-[250px] shadow-xl relative left-0 block bg-gradient-to-b from-[#232946] via-[#171717] to-[#232946] bottom-0 top-0 m-4 rounded-2xl overflow-hidden border border-[#232946]">
+    <div className={`w-[250px] min-w-[250px] max-w-[250px] shadow-xl relative left-0 ${mobile ? '' : 'hidden lg:block'} bg-gradient-to-b from-[#232946] via-[#171717] to-[#232946] bottom-0 top-0 m-4 rounded-2xl overflow-hidden border border-[#232946]`}>
       <div className="flex flex-col gap-y-6 w-full h-full p-5 bg-[#171717] bg-opacity-95 bg-clip-padding backdrop-filter backdrop-blur-xl">
         <div className="flex flex-col items-center mt-2 mb-8 gap-y-8 flex-1">
           <LogoSmall />
